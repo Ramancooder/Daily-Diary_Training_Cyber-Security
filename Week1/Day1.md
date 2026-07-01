@@ -1,35 +1,50 @@
-Day 01 – Introduction to Cybersecurity
+# 🔐 Day 01 — Introduction to Cybersecurity
 
-1. Topics Covered
+> **Date:** 22 June 2026  
+> **Week:** 01  
+> **Focus:** Cybersecurity Fundamentals
 
-Introduction to Cybersecurity
+---
 
-Importance of information security
+## 📚 Topics Covered
 
-Common cyber threats and attacks
+- Introduction to Cybersecurity
+- Importance of Information Security
+- Common Cyber Threats and Attacks
+- Threats, Vulnerabilities & Risks
+- CIA Triad
 
-Threats, vulnerabilities, and risks
+---
 
-CIA Triad
+## 🧠 Concepts Learned
 
-2. Concepts Learned
+- **Cybersecurity** protects systems, networks, applications, and data from unauthorized access and attacks.
+- The **CIA Triad** represents:
+  - 🔒 **Confidentiality** — Protecting information from unauthorized access
+  - 🛡️ **Integrity** — Preventing unauthorized modification of data
+  - ⚡ **Availability** — Ensuring systems and information remain accessible
+- A **threat** can exploit a **vulnerability** and create security **risk**.
+- Common attacks include malware, phishing, DoS, and unauthorized access.
 
-Cybersecurity protects systems, networks, applications, and data.
+---
 
-Confidentiality, Integrity, and Availability (CIA) are the core security principles.
+## 💻 Practical Work
 
-A threat can exploit a vulnerability and create security risk.
+- Reviewed basic cybersecurity terminology.
+- Studied common types of cyber attacks.
+- Examined the CIA Triad.
+- Reviewed basic security practices.
+- Explored the cybersecurity training environment.
 
-Common attacks include malware, phishing, DoS, and unauthorized access.
+---
 
-3. Practical Work
+## 🎯 Learning Outcome
 
-Studied basic cybersecurity terminology.
+> Developed a strong foundation in cybersecurity concepts and understood the relationship between **threats, vulnerabilities, risks, and the CIA Triad**.
 
-Reviewed common cyber attacks.
+---
 
-Examined the CIA Triad and basic security practices.
-
+**🔜 Next:** Cybersecurity Fundamentals & Security Controls
 Explored the cybersecurity training environment.
 
 4. Learning Outcome
