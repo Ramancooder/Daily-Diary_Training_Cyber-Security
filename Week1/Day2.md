@@ -40,10 +40,4 @@
 
 > Developed a better understanding of cybersecurity fundamentals and learned how **threats, vulnerabilities, risks, authentication, and access control** are connected.
 
----
 
-**🔜 Next:** Computer Networking Fundamentals
-
----
-
-⬅️ [Previous Day](Day1.md) | 🏠 [Main README](../README.md) | [Next Day](Day3.md) ➡️
