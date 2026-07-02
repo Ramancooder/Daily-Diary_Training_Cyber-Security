@@ -1,41 +1,49 @@
-# Day 02 – Cybersecurity Fundamentals
+# 🛡️ Day 02 — Cybersecurity Fundamentals
 
-## 1. Topics Covered
+> **Date:** 23 June 2026  
+> **Week:** 01  
+> **Focus:** Security Fundamentals & Basic Controls
 
-- Cybersecurity fundamentals.
-- Information security and its importance.
-- Types of cyber threats.
-- Common cyber attacks.
-- Threats, vulnerabilities, and risks.
-- Security controls and basic protection measures.
-- Authentication and access control.
+---
 
-## 2. Concepts Learned
+## 📚 Topics Covered
 
-### Cybersecurity Fundamentals
+- Cybersecurity fundamentals
+- Information security
+- Threats, vulnerabilities & risks
+- Common cyber attacks
+- Authentication & access control
+- Basic security controls
 
-Cybersecurity involves protecting computer systems, networks, applications, devices, and data from unauthorized access, attacks, damage, and disruption.
+---
 
-### Threats and Risks
+## 🧠 Concepts Learned
 
-A **threat** is a potential source of harm to a system, while **risk** represents the possibility of a threat exploiting a vulnerability and causing damage.
+- **Threat:** A potential cause of harm to a system or organization.
+- **Vulnerability:** A weakness that can be exploited by a threat.
+- **Risk:** The possibility of loss or damage resulting from a threat exploiting a vulnerability.
+- Common attacks include **malware, phishing, password attacks, DoS, and unauthorized access**.
+- **Authentication** verifies a user's identity, while **access control** determines what an authenticated user is allowed to access.
 
-### Common Cyber Attacks
+---
 
-Different types of cyber attacks can target systems and users, including malware, phishing, password attacks, denial-of-service attacks, and unauthorized access.
+## 💻 Practical Work
 
-### Authentication and Access Control
+- Reviewed different types of cyber attacks.
+- Studied the difference between threats, vulnerabilities, and risks.
+- Examined authentication and access-control mechanisms.
+- Reviewed basic security measures used to protect systems and data.
 
-Authentication verifies the identity of a user, while access control determines what resources an authenticated user is allowed to access.
+---
 
-## 3. Practical Work
+## 🎯 Learning Outcome
 
-- Reviewed different types of cyber threats.
-- Studied common cyber attack scenarios.
-- Identified the difference between threats, vulnerabilities, and risks.
-- Studied basic authentication and access-control concepts.
-- Reviewed basic security measures used to protect systems and information.
+> Developed a better understanding of cybersecurity fundamentals and learned how **threats, vulnerabilities, risks, authentication, and access control** are connected.
 
-## 4. Learning Outcome
+---
 
-I developed a better understanding of fundamental cybersecurity concepts and learned how threats, vulnerabilities, and risks are related. I also understood the basic role of authentication, access control, and security measures in protecting digital systems.
+**🔜 Next:** Computer Networking Fundamentals
+
+---
+
+⬅️ [Previous Day](Day1.md) | 🏠 [Main README](../README.md) | [Next Day](Day3.md) ➡️
