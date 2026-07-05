@@ -1,53 +1,48 @@
-# Day 05 – IP Addressing and Ports
+# 🌐 Day 05 — IP Addressing & Network Ports
 
-## 1. Topics Covered
+> **Date:** 26 June 2026  
+> **Week:** 01  
+> **Focus:** IP Addressing, Ports & Network Services
 
-- Introduction to IP addressing.
-- IPv4 and IPv6.
-- Public and private IP addresses.
-- Static and dynamic IP addresses.
-- Network ports.
-- Common port numbers.
-- Port-based services.
-- Importance of ports in cybersecurity.
+---
 
-## 2. Concepts Learned
+## 📚 Topics Covered
 
-### IP Addressing
+- IPv4 and IPv6 addressing
+- Public and private IP addresses
+- Static and dynamic IP addresses
+- Network ports
+- Common port numbers and services
+- Importance of ports in cybersecurity
 
-An IP address is a logical address used to identify a device on a network and enable communication between networked systems.
+---
 
-### IPv4 and IPv6
+## 🧠 Concepts Learned
 
-**IPv4** uses a 32-bit address format, while **IPv6** uses a 128-bit address format and provides a much larger address space.
+- **IPv4** uses 32-bit addresses, while **IPv6** uses 128-bit addresses.
+- **Public IP addresses** are used for communication over external networks, while **private IP addresses** are commonly used within local networks.
+- **Static IPs** remain manually assigned, while **dynamic IPs** can be assigned automatically.
+- A **port** identifies a communication endpoint associated with a network service.
+- Common ports include:
+  - `21` → FTP
+  - `22` → SSH
+  - `25` → SMTP
+  - `53` → DNS
+  - `80` → HTTP
+  - `443` → HTTPS
 
-### Public and Private IP Addresses
+---
 
-A **public IP address** is used for communication over the Internet, while a **private IP address** is generally used within local networks.
+## 💻 Practical Work
 
-### Network Ports
-
-A port is a logical communication endpoint used by network services and applications. Different services commonly use different port numbers.
-
-Some commonly encountered ports include:
-
-- **21** – FTP
-- **22** – SSH
-- **25** – SMTP
-- **53** – DNS
-- **80** – HTTP
-- **443** – HTTPS
-
-Understanding ports is important in cybersecurity because open ports can indicate services running on a system and can be examined during network reconnaissance.
-
-## 3. Practical Work
-
-- Studied IPv4 address structure.
-- Reviewed public and private IP addresses.
+- Reviewed IPv4 addressing and address types.
+- Identified public and private IP addresses.
 - Studied commonly used network ports.
-- Identified services associated with common ports.
-- Practiced basic commands for viewing network configuration and connectivity.
+- Associated ports with their respective services.
+- Practiced basic network configuration and connectivity commands.
 
-## 4. Learning Outcome
+---
 
-I developed an understanding of IP addressing and network ports and learned how they are used for communication between systems. I also understood why identifying open ports and the services running on them is an important part of network reconnaissance and cybersecurity.
+## 🎯 Learning Outcome
+
+> Developed a clear understanding of **IP addressing, network ports, and common services**, providing a foundation for network reconnaissance and security analysis.
