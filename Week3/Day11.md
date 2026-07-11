@@ -41,5 +41,3 @@
 
 > Gained practical knowledge of **Linux security tools, network interfaces, firewalls, and exposed services**, preparing for network reconnaissance and security testing.
 
-
-⬅️ [Previous Day](../Week2/Day10.md) | 🏠 [Main README](../README.md) | [Next Day](Day12.md) ➡️
